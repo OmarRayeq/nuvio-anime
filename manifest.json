@@ -1,7 +1,9 @@
-{
-  "id": "witanime",
-  "name": "Witanime",
-  "filename": "providers/witanime.js",
-  "supportedTypes": ["movie", "tv"],
-  "enabled": true
-}
+[
+  {
+    "id": "witanime",
+    "name": "Witanime",
+    "filename": "providers/witanime.js",
+    "supportedTypes": ["movie", "tv"],
+    "enabled": true
+  }
+]
